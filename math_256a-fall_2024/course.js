@@ -15,12 +15,14 @@
     const shortDate = Number(m)+'/'+Number(d);
     const text = [...row.cells].map(cell => [...cell.childNodes].map(child => child.textContent).join(' ')).join(' ');
     const authors = {CH:'Clausen Hesselholt', GW:'Görtz Wedhorn', V:'Vakil', R:'Riehl', STK:'Stacks Project', KS:'Kashiwara Schapira', Hes:'Hesselholt', Elm:'Elmanto', B:'Bourbaki', E:'Eisenbud'};
-    const tags = [...row.querySelectorAll('.lecture-reading a')].map(a => authors[a.hash.slice(1)] || a.textContent).join(' ');
+    const tags = [...row.querySelectorAll('.lecture-reading a')].map(a => authors[a.hash.slice(1)] || a.textContent);
+    // The GW citations are plain text. Keep both authors in the search index.
+    if (text.includes('GW, ')) tags.push(authors.GW);
     const video = row.querySelector('a[href*="youtube.com"]') ? 'video recording' : '';
     const number = row.querySelector('th').textContent;
     const format = row.querySelector('.lecture-title')?.title || '';
     const optional = row.querySelector('.reading-heading') || text.includes('for those interested') ? 'extra material' : '';
-    return {row, number, index:fold([text, optional, format, date, pretty, shortDate, m+'/'+d, m+'-'+d+'-'+yr, tags, video].join(' '))};
+    return {row, number, index:fold([text, optional, format, date, pretty, shortDate, m+'/'+d, m+'-'+d+'-'+yr, tags.join(' '), video].join(' '))};
   });
   function update() {
     const q = fold(input.value);
