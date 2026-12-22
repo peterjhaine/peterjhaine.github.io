@@ -186,6 +186,9 @@ html { scroll-behavior: auto; }
 .course-page .search-control input:focus-visible { outline: none; }
 .search-control:focus-within { box-shadow: 0 1px var(--sage); }
 .assignments-table { margin-top: 2rem; }
+.assignments-table .due-time { display: block; font-size: .875rem; }
+.assignments-table + .course-description .extra-sheet { margin-top: 1.6rem; }
+.assignments-table tbody td:nth-child(3)::first-letter { text-transform: uppercase; }
 .assignments-table td, .assignments-table th { padding: .94rem 1rem .94rem 0; }
 .assignments-table tr > :first-child { width: 10rem; white-space: nowrap; }
 .assignments-table tr > :nth-child(2) { width: 7rem; white-space: nowrap; }
@@ -232,6 +235,7 @@ html { scroll-behavior: auto; }
   .assignments-table tbody td:nth-child(n+3) { grid-column: 1 / -1; text-align: left; }
   .assignments-table tbody td:nth-child(4) { color: var(--muted); font: .9rem/1.5 var(--sans); }
   .assignments-table tbody td:nth-child(4)::before { content:'Submit '; }
+  .assignments-table tbody td:nth-child(4):has(.unspecified) { display: none; }
   .site-footer span { flex-basis: 100%; }
 }
 @media print {
