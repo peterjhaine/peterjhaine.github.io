@@ -187,15 +187,16 @@ html { scroll-behavior: auto; }
 .search-control:focus-within { box-shadow: 0 1px var(--sage); }
 .assignments-table { margin-top: 2rem; }
 .assignments-table td, .assignments-table th { padding: .94rem 1rem .94rem 0; }
-.assignments-table tr > :first-child { width: 6rem; white-space: nowrap; }
+.assignments-table tr > :first-child { width: 10rem; white-space: nowrap; }
 .assignments-table tr > :nth-child(2) { width: 7rem; white-space: nowrap; }
-.assignments-table tr > :last-child { text-align: right; padding-right: 0; color: var(--paper-soft); }
-.assignments-table tbody td:last-child { font-size: 1rem; }
+.assignments-table tr > :last-child { padding-right: 0; }
+.assignments-table tr > :nth-child(4) { text-align: right; color: var(--paper-soft); }
+.assignments-table tbody td:nth-child(4) { font-size: 1rem; }
 .assignments-table tbody td:nth-child(3) { color: var(--paper-soft); }
 .site-footer { margin-top: 5rem; }
 @media (max-width: 850px) {
   .course-nav { column-gap: 1.35rem; }
-  .assignments-table tr > :first-child { width: 4.6rem; }
+  .assignments-table tr > :first-child { width: 8.7rem; }
   .assignments-table tr > :nth-child(2) { width: 5.65rem; }
   .course-table .lecture-date { width: 5.1rem; }
 }
@@ -225,12 +226,12 @@ html { scroll-behavior: auto; }
   .assignments-table, .assignments-table tbody { display: block; }
   .assignments-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
   .assignments-table tbody tr { display: grid; grid-template-columns: 1fr auto; border-top: 1px solid var(--line-soft); padding: 1.1rem 0; gap: .45rem; }
-  .assignments-table tbody tr > * { width: auto; padding: 0; border: none; }
+  .assignments-table tbody tr > :is(th,td) { width: auto; padding: 0; border: none; }
   .assignments-table tbody td:nth-child(2) { text-align: right; }
   .assignments-table tbody td:nth-child(2)::before { content:'Due '; color:var(--muted); font: .9rem var(--sans); }
-  .assignments-table tbody td:nth-child(3), .assignments-table tbody td:last-child { grid-column: 1 / -1; text-align: left; }
-  .assignments-table tbody td:last-child { color: var(--muted); font: .9rem/1.5 var(--sans); }
-  .assignments-table tbody td:last-child::before { content:'Submit '; }
+  .assignments-table tbody td:nth-child(n+3) { grid-column: 1 / -1; text-align: left; }
+  .assignments-table tbody td:nth-child(4) { color: var(--muted); font: .9rem/1.5 var(--sans); }
+  .assignments-table tbody td:nth-child(4)::before { content:'Submit '; }
   .site-footer span { flex-basis: 100%; }
 }
 @media print {
