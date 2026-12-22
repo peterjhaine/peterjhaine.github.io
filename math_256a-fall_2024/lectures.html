@@ -1,0 +1,519 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Peter J. Haine">
+  <meta name="description" content="Lectures for Math 256A, Algebraic geometry, taught by Peter Haine at UC Berkeley in Fall 2024.">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0c1110">
+  <link href="favicon-32.png" rel="icon" sizes="32x32" type="image/png">
+  <title>Lectures · Algebraic geometry — Math 256A · Peter Haine</title>
+  <link href="site.css" rel="stylesheet">
+  <link href="course.css" rel="stylesheet">
+  <script src="course.js" defer></script>
+</head>
+<body class="course-page lectures">
+  <a class="skip-link" href="#content">Skip to course content</a>
+  <div aria-hidden="true" class="atmosphere"><div class="mist mist-a"></div><div class="mist mist-b"></div></div>
+  <main class="site-main" id="top" tabindex="-1">
+    <nav class="course-return" aria-label="Teaching">
+      <a href="https://peterjhaine.github.io/teaching.html"><span aria-hidden="true">←</span> Courses</a>
+    </nav>
+    <header class="page-header course-header">
+      <h1><a href="index.html">Algebraic geometry</a></h1>
+      <div class="course-meta"><p class="page-intro">Fall 2024 · UC Berkeley</p><span class="course-number">Math 256A</span></div>
+    </header>
+    <nav class="section-nav course-nav" aria-label="Course pages"><a href="index.html">Overview</a>
+<a href="lectures.html" aria-current="page">Lectures</a>
+<a href="problem-sets.html">Problem sets</a>
+<a href="term-paper.html">Term paper</a>
+<a href="references.html">References</a></nav>
+    <div id="content" tabindex="-1">
+<section class="course-section" id="lectures">
+  <h2>Lecture topics and corresponding reading</h2>
+  <div class="course-description">
+    <p>The abbreviations link to the <a href="references.html">reference texts</a> and the section numbers to the readings.</p>
+  </div>
+  <div class="lecture-toolbar" hidden>
+    <div class="lecture-search">
+      <label for="lecture-search">Search lectures</label>
+      <div class="search-control">
+        <input type="search" id="lecture-search" aria-describedby="lecture-count" autocomplete="off" placeholder="Topic, date, or author…">
+        <button type="button" id="clear-search" hidden>Clear</button>
+      </div>
+    </div>
+    <p id="lecture-count" class="lecture-count" role="status" aria-live="polite" aria-atomic="true">30 lectures</p>
+  </div>
+  <div class="course-table-wrap">
+    <table class="course-table" role="table">
+      <caption class="visually-hidden">Math 256A lectures, readings, notes, and recordings</caption>
+      <thead role="rowgroup"><tr role="row">
+        <th class="lecture-number" scope="col" role="columnheader">No.</th>
+        <th class="lecture-date" scope="col" role="columnheader">Date</th>
+        <th class="lecture-topic" scope="col" role="columnheader">Lecture topic (with link to notes)</th>
+        <th class="lecture-references" scope="col" role="columnheader">Corresponding reading</th>
+      </tr></thead>
+      <tbody role="rowgroup">
+<tr id="lecture-1" data-lecture role="row">
+  <th class="lecture-number" scope="row" role="rowheader"><a href="#lecture-1" aria-label="Lecture 1">1</a></th>
+  <td class="lecture-date" role="cell"><time datetime="2024-08-29">Aug 29</time><span class="lecture-day">Thu</span></td>
+  <td class="lecture-topic" role="cell"><a class="lecture-title" href="lecture_notes/08-29-2024.pdf" title="Notes (PDF)">The spectrum of a ring I: the Zariski topology</a></td>
+  <td class="lecture-references" role="cell"><ul class="reading-list">
+<li class="lecture-reading">[<a href="references.html#CH">CH</a>, <a class="reading-location" href="https://www.math.nagoya-u.ac.jp/~larsh/teaching/S2022_A/schemes.pdf#section.1" title="CH, p. 2" aria-label="CH §1">§1</a>; <a href="references.html#GW">GW</a>, <a class="reading-location" href="https://link.springer.com/content/pdf/10.1007/978-3-658-30733-2_3.pdf#page=2" title="GW, p. 42 · Springer" aria-label="GW §2.1">§2.1</a>]
+</li>
+</ul></td>
+</tr>
+<tr id="lecture-2" data-lecture role="row">
+  <th class="lecture-number" scope="row" role="rowheader"><a href="#lecture-2" aria-label="Lecture 2">2</a></th>
+  <td class="lecture-date" role="cell"><time datetime="2024-09-03">Sep 3</time><span class="lecture-day">Tue</span></td>
+  <td class="lecture-topic" role="cell"><a class="lecture-title" href="lecture_notes/09-03-2024.pdf" title="Notes (PDF)">The spectrum of a ring II: topological properties</a></td>
+  <td class="lecture-references" role="cell"><ul class="reading-list">
+<li class="lecture-reading">[<a href="references.html#CH">CH</a>, <a class="reading-location" href="https://www.math.nagoya-u.ac.jp/~larsh/teaching/S2022_A/schemes.pdf#section.1" title="CH, p. 2" aria-label="CH §1">§1</a>]
+</li>
+<li class="lecture-reading">Irreducibility [<a href="references.html#GW">GW</a>, <a class="reading-location" href="https://link.springer.com/content/pdf/10.1007/978-3-658-30733-2_2.pdf#page=7" title="GW, p. 13 · Springer" aria-label="GW §1.5">§1.5</a>]
+</li>
+<li class="lecture-reading">The ideal correspondence for localizations [<a href="references.html#E">E</a>, <a class="reading-location" href="https://link.springer.com/content/pdf/10.1007/978-1-4612-5350-1_4.pdf#page=5" title="E, p. 61 · Springer" aria-label="E Proposition 2.2">Proposition 2.2</a>]
+</li>
+<li class="lecture-reading">Most everything else [<a href="references.html#GW">GW</a>, <a class="reading-location" href="https://link.springer.com/content/pdf/10.1007/978-3-658-30733-2_3.pdf#page=3" title="GW, p. 43 · Springer" aria-label="GW §§2.2">§§2.2</a>–<a class="reading-location" href="https://link.springer.com/content/pdf/10.1007/978-3-658-30733-2_3.pdf#page=6" title="GW, p. 46 · Springer" aria-label="GW 2.4">2.4</a>]
+</li>
+</ul></td>
+</tr>
+<tr id="lecture-3" data-lecture role="row">
+  <th class="lecture-number" scope="row" role="rowheader"><a href="#lecture-3" aria-label="Lecture 3">3</a></th>
+  <td class="lecture-date" role="cell"><time datetime="2024-09-05">Sep 5</time><span class="lecture-day">Thu</span></td>
+  <td class="lecture-topic" role="cell"><a class="lecture-title" href="lecture_notes/09-05-2024.pdf" title="Notes (PDF)">The spectrum of a ring III: toward sheaf theory</a></td>
+  <td class="lecture-references" role="cell"><ul class="reading-list">
+<li class="lecture-reading">[<a href="references.html#CH">CH</a>, <a class="reading-location" href="https://www.math.nagoya-u.ac.jp/~larsh/teaching/S2022_A/schemes.pdf#section.1" title="CH, p. 2" aria-label="CH §1">§1</a>]
+</li>
+<li class="lecture-reading">Krull dimension: [<a href="references.html#GW">GW</a>, <a class="reading-location" href="https://link.springer.com/content/pdf/10.1007/978-3-658-30733-2_6.pdf#page=3" title="GW, p. 123 · Springer" aria-label="GW §5.3">§5.3</a>]
+</li>
+<li class="lecture-reading">Category theory background: [<a href="references.html#Hes">Hes</a>, <a class="reading-location" href="https://www.math.nagoya-u.ac.jp/~larsh/teaching/S2023_PM/categories.pdf#page=2" title="Hes, PDF p. 2" aria-label="Hes §1">§1</a>; <a href="references.html#R">R</a>, <a class="reading-location" href="https://emilyriehl.github.io/files/context.pdf#page=21" title="R, PDF p. 21" aria-label="R Chapter 1">Chapter 1</a>]
+</li>
+<li class="lecture-reading"><a href="https://qchu.wordpress.com/2009/12/21/affine-varieties-and-regular-maps/">Description of the primes of a polynomial ring over a PID</a> (used to describe <math><msubsup><mi>𝐀</mi><mi>k</mi><mn>2</mn></msubsup></math>).
+</li>
+<li class="lecture-reading">Miller, <a href="https://math.mit.edu/~hrm/papers/ss.pdf"><em>Leray in Oflag XVIIA: The origins of sheaf theory, sheaf cohomology, and spectral sequences</em></a>
+</li>
+</ul></td>
+</tr>
+<tr id="lecture-4" data-lecture role="row">
+  <th class="lecture-number" scope="row" role="rowheader"><a href="#lecture-4" aria-label="Lecture 4">4</a></th>
+  <td class="lecture-date" role="cell"><time datetime="2024-09-10">Sep 10</time><span class="lecture-day">Tue</span></td>
+  <td class="lecture-topic" role="cell"><div class="lecture-away">Peter away: video lecture</div><a class="lecture-title" href="lecture_notes/09-10-2024.pdf" title="Notes (PDF)">Category theory &amp; sheaf theory I</a><div class="lecture-recording"><a href="https://www.youtube.com/watch?v=P-J-MkPnqPw" aria-label="Recording of lecture 4">Recording</a></div></td>
+  <td class="lecture-references" role="cell"><ul class="reading-list">
+<li class="lecture-reading">[<a href="references.html#CH">CH</a>, <a class="reading-location" href="https://www.math.nagoya-u.ac.jp/~larsh/teaching/S2022_A/schemes.pdf#section.2" title="CH, p. 9" aria-label="CH §2">§2</a>]
+</li>
+<li class="lecture-reading">[<a href="references.html#Hes">Hes</a>, <a class="reading-location" href="https://www.math.nagoya-u.ac.jp/~larsh/teaching/S2023_PM/categories.pdf#page=31" title="Hes, PDF p. 31" aria-label="Hes §4">§4</a>; <a href="references.html#R">R</a>, <a class="reading-location" href="https://emilyriehl.github.io/files/context.pdf#page=51" title="R, PDF p. 51" aria-label="R §§1.5">§§1.5</a>–<a class="reading-location" href="https://emilyriehl.github.io/files/context.pdf#page=59" title="R, PDF p. 59" aria-label="R 1.6">1.6</a> and <a class="reading-location" href="https://emilyriehl.github.io/files/context.pdf#page=74" title="R, PDF p. 74" aria-label="R §§2.1">§§2.1</a>–<a class="reading-location" href="https://emilyriehl.github.io/files/context.pdf#page=87" title="R, PDF p. 87" aria-label="R 2.3">2.3</a>]
+</li>
+<li class="lecture-reading">Terry Tao&#x27;s blog post <a href="https://terrytao.wordpress.com/2023/08/25/yonedas-lemma-as-an-identification-of-form-and-function-the-case-study-of-polynomials/"><em>Yoneda’s lemma as an identification of form and function: the case study of polynomials</em></a>
+</li>
+</ul></td>
+</tr>
+<tr id="lecture-5" data-lecture role="row">
+  <th class="lecture-number" scope="row" role="rowheader"><a href="#lecture-5" aria-label="Lecture 5">5</a></th>
+  <td class="lecture-date" role="cell"><time datetime="2024-09-12">Sep 12</time><span class="lecture-day">Thu</span></td>
+  <td class="lecture-topic" role="cell"><div class="lecture-away">Peter away: video lecture</div><a class="lecture-title" href="lecture_notes/09-12-2024.pdf" title="Notes (PDF)">Category theory &amp; sheaf theory II</a><div class="lecture-recording"><a href="https://www.youtube.com/watch?v=ndUBwTG5YQg" aria-label="Recording of lecture 5">Recording</a></div></td>
+  <td class="lecture-references" role="cell"><ul class="reading-list">
+<li class="lecture-reading">[<a href="references.html#CH">CH</a>, <a class="reading-location" href="https://www.math.nagoya-u.ac.jp/~larsh/teaching/S2022_A/schemes.pdf#section.2" title="CH, p. 9" aria-label="CH §2">§2</a>]
+</li>
+<li class="lecture-reading">(Co)limits: [<a href="references.html#Hes">Hes</a>, <a class="reading-location" href="https://www.math.nagoya-u.ac.jp/~larsh/teaching/S2023_PM/categories.pdf#page=14" title="Hes, PDF p. 14" aria-label="Hes §2">§2</a>; <a href="references.html#R">R</a>, <a class="reading-location" href="https://emilyriehl.github.io/files/context.pdf#page=101" title="R, PDF p. 101" aria-label="R Chapters 3">Chapters 3</a>]
+</li>
+<li class="lecture-reading">The structure sheaf: [<a href="references.html#GW">GW</a>, <a class="reading-location" href="https://link.springer.com/content/pdf/10.1007/978-3-658-30733-2_3.pdf#page=19" title="GW, p. 59 · Springer" aria-label="GW §2.10">§2.10</a>; <a href="references.html#V">V</a>, <a class="reading-location" href="https://math.stanford.edu/~vakil/216blog/FOAGjul2724public.pdf#page=131" title="V, PDF p. 131" aria-label="V §4.1">§4.1</a>]
+</li>
+</ul></td>
+</tr>
+<tr id="lecture-6" data-lecture role="row">
+  <th class="lecture-number" scope="row" role="rowheader"><a href="#lecture-6" aria-label="Lecture 6">6</a></th>
+  <td class="lecture-date" role="cell"><time datetime="2024-09-17">Sep 17</time><span class="lecture-day">Tue</span></td>
+  <td class="lecture-topic" role="cell"><a class="lecture-title" href="lecture_notes/09-17-2024.pdf" title="Notes (PDF)">Category theory &amp; sheaf theory III</a></td>
+  <td class="lecture-references" role="cell"><ul class="reading-list">
+<li class="lecture-reading">[<a href="references.html#CH">CH</a>, <a class="reading-location" href="https://www.math.nagoya-u.ac.jp/~larsh/teaching/S2022_A/schemes.pdf#section.2" title="CH, p. 9" aria-label="CH §2">§2</a>]
+</li>
+<li class="lecture-reading">(Co)limits: [<a href="references.html#Hes">Hes</a>, <a class="reading-location" href="https://www.math.nagoya-u.ac.jp/~larsh/teaching/S2023_PM/categories.pdf#page=14" title="Hes, PDF p. 14" aria-label="Hes §2">§2</a>; <a href="references.html#R">R</a>, <a class="reading-location" href="https://emilyriehl.github.io/files/context.pdf#page=101" title="R, PDF p. 101" aria-label="R Chapters 3">Chapters 3</a>]
+</li>
+<li class="lecture-reading">Sheaf theory: [<a href="references.html#CH">CH</a>, <a class="reading-location" href="https://www.math.nagoya-u.ac.jp/~larsh/teaching/S2022_A/schemes.pdf#section.2" title="CH, p. 9" aria-label="CH §2">§2</a> and <a class="reading-location" href="https://www.math.nagoya-u.ac.jp/~larsh/teaching/S2022_A/schemes.pdf#section.3" title="CH, p. 15" aria-label="CH §3">§3</a>;<a href="references.html#GW">GW</a>, <a class="reading-location" href="https://link.springer.com/content/pdf/10.1007/978-3-658-30733-2_3.pdf#page=8" title="GW, p. 48 · Springer" aria-label="GW §§2.5">§§2.5</a>–<a class="reading-location" href="https://link.springer.com/content/pdf/10.1007/978-3-658-30733-2_3.pdf#page=14" title="GW, p. 54 · Springer" aria-label="GW 2.8">2.8</a>; <a href="references.html#V">V</a>, <a class="reading-location" href="https://math.stanford.edu/~vakil/216blog/FOAGjul2724public.pdf#page=71" title="V, PDF p. 71" aria-label="V Chapter 2">Chapter 2</a>]
+</li>
+<li class="lecture-reading">The &quot;key lemma&quot; we used to see that the structure sheaf is a sheaf: [<a href="references.html#STK">STK</a>, Tag <a href="https://stacks.math.columbia.edu/tag/00EK">00EK</a>]
+</li>
+</ul></td>
+</tr>
+<tr id="lecture-7" data-lecture role="row">
+  <th class="lecture-number" scope="row" role="rowheader"><a href="#lecture-7" aria-label="Lecture 7">7</a></th>
+  <td class="lecture-date" role="cell"><time datetime="2024-09-19">Sep 19</time><span class="lecture-day">Thu</span></td>
+  <td class="lecture-topic" role="cell"><a class="lecture-title" href="lecture_notes/09-19-2024.pdf" title="Notes (PDF)">Category theory &amp; sheaf theory IV</a></td>
+  <td class="lecture-references" role="cell"><ul class="reading-list">
+<li class="lecture-reading">Adjunctions: [<a href="references.html#Hes">Hes</a>, <a class="reading-location" href="https://www.math.nagoya-u.ac.jp/~larsh/teaching/S2023_PM/categories.pdf#page=23" title="Hes, PDF p. 23" aria-label="Hes §3">§3</a>; <a href="references.html#R">R</a>, <a class="reading-location" href="https://emilyriehl.github.io/files/context.pdf#page=152" title="R, PDF p. 152" aria-label="R §4.1">§4.1</a> &amp; <a class="reading-location" href="https://emilyriehl.github.io/files/context.pdf#page=177" title="R, PDF p. 177" aria-label="R 4.5">4.5</a>]
+</li>
+<li class="lecture-reading">Sheaf theory: [<a href="references.html#CH">CH</a>, <a class="reading-location" href="https://www.math.nagoya-u.ac.jp/~larsh/teaching/S2022_A/schemes.pdf#section.2" title="CH, p. 9" aria-label="CH §2">§2</a> and <a class="reading-location" href="https://www.math.nagoya-u.ac.jp/~larsh/teaching/S2022_A/schemes.pdf#section.3" title="CH, p. 15" aria-label="CH §3">§3</a>; <a href="references.html#GW">GW</a>, <a class="reading-location" href="https://link.springer.com/content/pdf/10.1007/978-3-658-30733-2_3.pdf#page=8" title="GW, p. 48 · Springer" aria-label="GW §§2.5">§§2.5</a>–<a class="reading-location" href="https://link.springer.com/content/pdf/10.1007/978-3-658-30733-2_3.pdf#page=14" title="GW, p. 54 · Springer" aria-label="GW 2.8">2.8</a>; <a href="references.html#V">V</a>, <a class="reading-location" href="https://math.stanford.edu/~vakil/216blog/FOAGjul2724public.pdf#page=71" title="V, PDF p. 71" aria-label="V Chapter 2">Chapter 2</a>]
+</li>
+</ul>
+<div class="reading-heading"><em>Extra material for those interested:</em></div>
+<ul class="reading-list">
+<li class="lecture-reading">Brian Conrad&#x27;s <a href="https://virtualmath1.stanford.edu/~conrad/216APage/handouts/sheafification.pdf">notes</a> giving a different (two step) construction of sheafification using covers rather than stalks.
+</li>
+<li class="lecture-reading">Dongryul Kim&#x27;s blog post <a href="https://dongryul-kim.github.io/blog/sheafification/"><em>How to sheafify in one go</em></a> gives a nice explaination of a yet another construction of sheafification using hypercovers.
+</li>
+</ul></td>
+</tr>
+<tr id="lecture-8" data-lecture role="row">
+  <th class="lecture-number" scope="row" role="rowheader"><a href="#lecture-8" aria-label="Lecture 8">8</a></th>
+  <td class="lecture-date" role="cell"><time datetime="2024-09-24">Sep 24</time><span class="lecture-day">Tue</span></td>
+  <td class="lecture-topic" role="cell"><div class="lecture-away">Peter away: video lecture</div><a class="lecture-title" href="lecture_notes/09-24-2024.pdf" title="Notes (PDF)">Locally ringed spaces &amp; schemes I</a><div class="lecture-recording"><a href="https://www.youtube.com/watch?v=UCx_9jsiw9Q" aria-label="Recording of lecture 8">Recording</a></div></td>
+  <td class="lecture-references" role="cell"><ul class="reading-list">
+<li class="lecture-reading">Locally ringed spaces and Spec(<i>A</i>) as a locally ringed space: [<a href="references.html#CH">CH</a>, <a class="reading-location" href="https://www.math.nagoya-u.ac.jp/~larsh/teaching/S2022_A/schemes.pdf#section.4" title="CH, p. 25" aria-label="CH §4">§4</a>; <a href="references.html#GW">GW</a>, <a class="reading-location" href="https://link.springer.com/content/pdf/10.1007/978-3-658-30733-2_3.pdf#page=16" title="GW, p. 56 · Springer" aria-label="GW §§2.9">§§2.9</a>–<a class="reading-location" href="https://link.springer.com/content/pdf/10.1007/978-3-658-30733-2_3.pdf#page=21" title="GW, p. 61 · Springer" aria-label="GW 2.12">2.12</a>]
+</li>
+<li class="lecture-reading">The definition of a scheme: [<a href="references.html#CH">CH</a>, <a class="reading-location" href="https://www.math.nagoya-u.ac.jp/~larsh/teaching/S2022_A/schemes.pdf#section.4" title="CH, p. 25" aria-label="CH §4">§4</a>; <a href="references.html#GW">GW</a>, <a class="reading-location" href="https://link.springer.com/content/pdf/10.1007/978-3-658-30733-2_4.pdf#page=1" title="GW, p. 67 · Springer" aria-label="GW §3.1">§3.1</a>]
+</li>
+</ul></td>
+</tr>
+<tr id="lecture-9" data-lecture role="row">
+  <th class="lecture-number" scope="row" role="rowheader"><a href="#lecture-9" aria-label="Lecture 9">9</a></th>
+  <td class="lecture-date" role="cell"><time datetime="2024-09-26">Sep 26</time><span class="lecture-day">Thu</span></td>
+  <td class="lecture-topic" role="cell"><div class="lecture-away">Peter away: video lecture</div><a class="lecture-title" href="lecture_notes/09-26-2024.pdf" title="Notes (PDF)">Locally ringed spaces &amp; schemes II</a><div class="lecture-recording"><a href="https://www.youtube.com/watch?v=gOv2sncxPSw" aria-label="Recording of lecture 9">Recording</a></div></td>
+  <td class="lecture-references" role="cell"><ul class="reading-list">
+<li class="lecture-reading">Open subschemes: [<a href="references.html#GW">GW</a>, <a class="reading-location" href="https://link.springer.com/content/pdf/10.1007/978-3-658-30733-2_4.pdf#page=2" title="GW, p. 68 · Springer" aria-label="GW §3.2">§3.2</a>]
+</li>
+<li class="lecture-reading">The adjunction <span class="math">Γ : <b>LRS</b> ⇄ <b>Ring</b><sup>op</sup> : Spec</span>: [<a href="references.html#CH">CH</a>, <a class="reading-location" href="https://www.math.nagoya-u.ac.jp/~larsh/teaching/S2022_A/schemes.pdf#section.4" title="CH, p. 25" aria-label="CH §4">§4</a>; <a href="references.html#GW">GW</a>, <a class="reading-location" href="https://link.springer.com/content/pdf/10.1007/978-3-658-30733-2_4.pdf#page=3" title="GW, p. 69 · Springer" aria-label="GW §3.3">§3.3</a>]
+</li>
+<li class="lecture-reading">Gluing schemes: [<a href="references.html#GW">GW</a>, <a class="reading-location" href="https://link.springer.com/content/pdf/10.1007/978-3-658-30733-2_4.pdf#page=5" title="GW, p. 71 · Springer" aria-label="GW §3.5">§3.5</a>]
+</li>
+<li class="lecture-reading">Construction of <math><msubsup><mi>𝐏</mi><mi>A</mi><mi>n</mi></msubsup></math>: [<a href="references.html#GW">GW</a>, <a class="reading-location" href="https://link.springer.com/content/pdf/10.1007/978-3-658-30733-2_4.pdf#page=8" title="GW, p. 74 · Springer" aria-label="GW §3.6">§3.6</a>]
+</li>
+</ul></td>
+</tr>
+<tr id="lecture-10" data-lecture role="row">
+  <th class="lecture-number" scope="row" role="rowheader"><a href="#lecture-10" aria-label="Lecture 10">10</a></th>
+  <td class="lecture-date" role="cell"><time datetime="2024-10-01">Oct 1</time><span class="lecture-day">Tue</span></td>
+  <td class="lecture-topic" role="cell"><a class="lecture-title" href="lecture_notes/10-01-2024.pdf" title="Notes (PDF)">The basics of schemes I</a></td>
+  <td class="lecture-references" role="cell"><ul class="reading-list">
+<li class="lecture-reading">Morphisms from spectra of fields to schemes: [<a href="references.html#GW">GW</a>, <a class="reading-location" href="https://link.springer.com/content/pdf/10.1007/978-3-658-30733-2_4.pdf#page=5" title="GW, p. 71 · Springer" aria-label="GW §3.4">§3.4</a>]
+</li>
+<li class="lecture-reading">Sober spaces: [<a href="references.html#STK">STK</a>, Tag <a href="https://stacks.math.columbia.edu/tag/004U">004U</a>]
+</li>
+<li class="lecture-reading">Reduced schemes, integral schemes, function fields: [<a href="references.html#GW">GW</a>, <a class="reading-location" href="https://link.springer.com/content/pdf/10.1007/978-3-658-30733-2_4.pdf#page=11" title="GW, p. 77 · Springer" aria-label="GW §§3.10">§§3.10</a>–<a class="reading-location" href="https://link.springer.com/content/pdf/10.1007/978-3-658-30733-2_4.pdf#page=13" title="GW, p. 79 · Springer" aria-label="GW 3.11">3.11</a>]
+</li>
+<li class="lecture-reading">A non-integral connected scheme whose local rings are domains: [<a href="references.html#STK">Stacks</a>, Tag <a href="https://stacks.math.columbia.edu/tag/0568">0568</a>]
+</li>
+</ul></td>
+</tr>
+<tr id="lecture-11" data-lecture role="row">
+  <th class="lecture-number" scope="row" role="rowheader"><a href="#lecture-11" aria-label="Lecture 11">11</a></th>
+  <td class="lecture-date" role="cell"><time datetime="2024-10-03">Oct 3</time><span class="lecture-day">Thu</span></td>
+  <td class="lecture-topic" role="cell"><a class="lecture-title" href="lecture_notes/10-03-2024.pdf" title="Notes (PDF)">The basics of schemes II</a></td>
+  <td class="lecture-references" role="cell"><ul class="reading-list">
+<li class="lecture-reading">Noetherian schemes [<a href="references.html#GW">GW</a>, <a class="reading-location" href="https://link.springer.com/content/pdf/10.1007/978-3-658-30733-2_4.pdf#page=10" title="GW, p. 76 · Springer" aria-label="GW §3.9">§3.9</a>]
+</li>
+<li class="lecture-reading">A noetherian scheme whose ring of global sections is not noetherian [<a href="https://math.stackexchange.com/questions/818578/">MO:818578</a>]
+</li>
+<li class="lecture-reading">The functor of points: [<a href="references.html#CH">CH</a>, <a class="reading-location" href="https://www.math.nagoya-u.ac.jp/~larsh/teaching/S2022_A/schemes.pdf#section.10" title="CH, p. 80" aria-label="CH §10">§10</a>; <a href="references.html#GW">GW</a>, <a class="reading-location" href="https://link.springer.com/content/pdf/10.1007/978-3-658-30733-2_5.pdf#page=1" title="GW, p. 95 · Springer" aria-label="GW §4.1">§4.1</a>]
+</li>
+<li class="lecture-reading">For schemes locally of finite type over an algebraically closed field <i>k</i>, closed points are <i>k</i>-points: [<a href="references.html#GW">GW</a>, <a class="reading-location" href="https://link.springer.com/content/pdf/10.1007/978-3-658-30733-2_4.pdf#page=17" title="GW, p. 83 · Springer" aria-label="GW Corollary 3.36">Corollary 3.36</a>]
+</li>
+</ul></td>
+</tr>
+<tr id="lecture-12" data-lecture role="row">
+  <th class="lecture-number" scope="row" role="rowheader"><a href="#lecture-12" aria-label="Lecture 12">12</a></th>
+  <td class="lecture-date" role="cell"><time datetime="2024-10-08">Oct 8</time><span class="lecture-day">Tue</span></td>
+  <td class="lecture-topic" role="cell"><a class="lecture-title" href="lecture_notes/10-08-2024.pdf" title="Notes (PDF)">Fiber products &amp; representability I</a></td>
+  <td class="lecture-references" role="cell"><ul class="reading-list">
+<li class="lecture-reading">The representability criterion: [<a href="references.html#CH">CH</a>, <a class="reading-location" href="https://www.math.nagoya-u.ac.jp/~larsh/teaching/S2022_A/schemes.pdf#equation.10.6" title="CH, p. 84" aria-label="CH Theorem 10.6">Theorem 10.6</a>; <a href="references.html#GW">GW</a>, <a class="reading-location" href="https://link.springer.com/content/pdf/10.1007/978-3-658-30733-2_9.pdf#page=1" title="GW, p. 208 · Springer" aria-label="GW §§8.1">§§8.1</a>–<a class="reading-location" href="https://link.springer.com/content/pdf/10.1007/978-3-658-30733-2_9.pdf#page=4" title="GW, p. 211 · Springer" aria-label="GW 8.3">8.3</a>; <a href="references.html#STK">STK</a>, Tag <a href="https://stacks.math.columbia.edu/tag/01JF">01JF</a>]
+</li>
+<li class="lecture-reading">Existence of pullbacks of schemes:
+<ul>
+<li class="lecture-reading">Using the representability criterion: [<a href="references.html#CH">CH</a>, <a class="reading-location" href="https://www.math.nagoya-u.ac.jp/~larsh/teaching/S2022_A/schemes.pdf#equation.11.3" title="CH, p. 88" aria-label="CH Theorem 11.3">Theorem 11.3</a>; <a href="references.html#STK">STK</a>, Tag <a href="https://stacks.math.columbia.edu/tag/01JL">01JL</a>]</li>
+<li class="lecture-reading">A slightly more hands-on approach: [<a href="references.html#GW">GW</a>, <a class="reading-location" href="https://link.springer.com/content/pdf/10.1007/978-3-658-30733-2_5.pdf#page=8" title="GW, p. 102 · Springer" aria-label="GW Theorem 4.18">Theorem 4.18</a>; <a href="references.html#V">V</a>, <a class="reading-location" href="https://math.stanford.edu/~vakil/216blog/FOAGjul2724public.pdf#page=275" title="V, PDF p. 275" aria-label="V beginning of §10.1">beginning of §10.1</a>]</li>
+</ul>
+</li>
+</ul></td>
+</tr>
+<tr id="lecture-13" data-lecture role="row">
+  <th class="lecture-number" scope="row" role="rowheader"><a href="#lecture-13" aria-label="Lecture 13">13</a></th>
+  <td class="lecture-date" role="cell"><time datetime="2024-10-10">Oct 10</time><span class="lecture-day">Thu</span></td>
+  <td class="lecture-topic" role="cell"><a class="lecture-title" href="lecture_notes/10-10-2024.pdf" title="Notes (PDF)">Fiber products and representability II</a></td>
+  <td class="lecture-references" role="cell"><ul class="reading-list">
+<li class="lecture-reading">Quotients by equivalence relations: [<a href="references.html#CH">CH</a>, <a class="reading-location" href="https://www.math.nagoya-u.ac.jp/~larsh/teaching/S2022_A/schemes.pdf#section.7" title="CH, p. 54" aria-label="CH §7">§7</a>]
+</li>
+<li class="lecture-reading">The representability criterion: [<a href="references.html#CH">CH</a>, <a class="reading-location" href="https://www.math.nagoya-u.ac.jp/~larsh/teaching/S2022_A/schemes.pdf#equation.10.6" title="CH, p. 84" aria-label="CH Theorem 10.6">Theorem 10.6</a>; <a href="references.html#GW">GW</a>, <a class="reading-location" href="https://link.springer.com/content/pdf/10.1007/978-3-658-30733-2_9.pdf#page=1" title="GW, p. 208 · Springer" aria-label="GW §§8.1">§§8.1</a>–<a class="reading-location" href="https://link.springer.com/content/pdf/10.1007/978-3-658-30733-2_9.pdf#page=4" title="GW, p. 211 · Springer" aria-label="GW 8.3">8.3</a>; <a href="references.html#STK">STK</a>, Tag <a href="https://stacks.math.columbia.edu/tag/01JF">01JF</a>]
+</li>
+<li class="lecture-reading">Why representable open embeddings are monomorphisms of Zariski sheaves: <a href="handouts/representable_monomorphisms.pdf"><em>Supplemental note on representable monomorphisms</em></a>
+</li>
+<li class="lecture-reading">The basics of pullbacks: [<a href="references.html#GW">GW</a>, <a class="reading-location" href="https://link.springer.com/content/pdf/10.1007/978-3-658-30733-2_5.pdf#page=5" title="GW, p. 99 · Springer" aria-label="GW §§4.4">§§4.4</a>–<a class="reading-location" href="https://link.springer.com/content/pdf/10.1007/978-3-658-30733-2_5.pdf#page=14" title="GW, p. 108 · Springer" aria-label="GW 4.8">4.8</a>]
+</li>
+<li class="lecture-reading">Example computations of pullbacks: [<a href="references.html#V">V</a>, <a class="reading-location" href="https://math.stanford.edu/~vakil/216blog/FOAGjul2724public.pdf#page=281" title="V, PDF p. 281" aria-label="V §§10.2">§§10.2</a> &amp; <a class="reading-location" href="https://math.stanford.edu/~vakil/216blog/FOAGjul2724public.pdf#page=285" title="V, PDF p. 285" aria-label="V 10.3">10.3</a>]
+<ul>
+<li class="lecture-reading"><em>There are a lot of great examples here. Reading this will be super useful!</em></li>
+</ul>
+</li>
+</ul></td>
+</tr>
+<tr id="lecture-14" data-lecture role="row">
+  <th class="lecture-number" scope="row" role="rowheader"><a href="#lecture-14" aria-label="Lecture 14">14</a></th>
+  <td class="lecture-date" role="cell"><time datetime="2024-10-15">Oct 15</time><span class="lecture-day">Tue</span></td>
+  <td class="lecture-topic" role="cell"><a class="lecture-title" href="lecture_notes/10-15-2024.pdf" title="Notes (PDF)">𝒪<sub><i>X</i></sub>-modules and quasicoherent sheaves I</a></td>
+  <td class="lecture-references" role="cell"><ul class="reading-list">
+<li class="lecture-reading">[<a href="references.html#CH">CH</a>, <a class="reading-location" href="https://www.math.nagoya-u.ac.jp/~larsh/teaching/S2022_A/schemes.pdf#section.6" title="CH, p. 46" aria-label="CH §6">§6</a>]
+</li>
+</ul></td>
+</tr>
+<tr id="lecture-15" data-lecture role="row">
+  <th class="lecture-number" scope="row" role="rowheader"><a href="#lecture-15" aria-label="Lecture 15">15</a></th>
+  <td class="lecture-date" role="cell"><time datetime="2024-10-17">Oct 17</time><span class="lecture-day">Thu</span></td>
+  <td class="lecture-topic" role="cell"><a class="lecture-title" href="lecture_notes/10-17-2024.pdf" title="Notes (PDF)">𝒪<sub><i>X</i></sub>-modules and quasicoherent sheaves II</a></td>
+  <td class="lecture-references" role="cell"><ul class="reading-list">
+<li class="lecture-reading">[<a href="references.html#CH">CH</a>, <a class="reading-location" href="https://www.math.nagoya-u.ac.jp/~larsh/teaching/S2022_A/schemes.pdf#section.6" title="CH, p. 46" aria-label="CH §6">§6</a> &amp; <a class="reading-location" href="https://www.math.nagoya-u.ac.jp/~larsh/teaching/S2022_A/schemes.pdf#section.7" title="CH, p. 54" aria-label="CH §7">§7</a>]
+</li>
+</ul></td>
+</tr>
+<tr id="lecture-16" data-lecture role="row">
+  <th class="lecture-number" scope="row" role="rowheader"><a href="#lecture-16" aria-label="Lecture 16">16</a></th>
+  <td class="lecture-date" role="cell"><time datetime="2024-10-22">Oct 22</time><span class="lecture-day">Tue</span></td>
+  <td class="lecture-topic" role="cell"><a class="lecture-title" href="lecture_notes/10-22-2024.pdf" title="Notes (PDF)">Closed immersions &amp; vector bundles</a></td>
+  <td class="lecture-references" role="cell"><ul class="reading-list">
+<li class="lecture-reading">[<a href="references.html#CH">CH</a>, <a class="reading-location" href="https://www.math.nagoya-u.ac.jp/~larsh/teaching/S2022_A/schemes.pdf#section.7" title="CH, p. 54" aria-label="CH §7">§7</a> &amp; <a class="reading-location" href="https://www.math.nagoya-u.ac.jp/~larsh/teaching/S2022_A/schemes.pdf#section.8" title="CH, p. 64" aria-label="CH §8">§8</a>]
+</li>
+<li class="lecture-reading">Closed subschemes: [<a href="references.html#GW">GW</a>, <a class="reading-location" href="https://link.springer.com/content/pdf/10.1007/978-3-658-30733-2_4.pdf#page=19" title="GW, p. 85 · Springer" aria-label="GW §3.15">§3.15</a>]
+</li>
+<li class="lecture-reading">The reduced subscheme: [<a href="references.html#GW">GW</a>, <a class="reading-location" href="https://link.springer.com/content/pdf/10.1007/978-3-658-30733-2_4.pdf#page=23" title="GW, p. 89 · Springer" aria-label="GW §3.18">§3.18</a>]
+</li>
+<li class="lecture-reading">Equivalent characterizations of finite projective modules (aka vector bundles on affine schemes): [<a href="references.html#STK">STK</a>, Tag <a href="https://stacks.math.columbia.edu/tag/00NX">00NX</a>]
+</li>
+<li class="lecture-reading">Vector bundles &amp; line bundles: [<a href="references.html#GW">GW</a>, <a class="reading-location" href="https://link.springer.com/content/pdf/10.1007/978-3-658-30733-2_8.pdf#page=9" title="GW, p. 180 · Springer" aria-label="GW §7.5">§7.5</a>; <a href="references.html#V">V</a>, <a class="reading-location" href="https://math.stanford.edu/~vakil/216blog/FOAGjul2724public.pdf#page=404" title="V, PDF p. 404" aria-label="V §14.2">§14.2</a>–<a class="reading-location" href="https://math.stanford.edu/~vakil/216blog/FOAGjul2724public.pdf#page=410" title="V, PDF p. 410" aria-label="V 14.3">14.3</a>]
+</li>
+</ul></td>
+</tr>
+<tr id="lecture-17" data-lecture role="row">
+  <th class="lecture-number" scope="row" role="rowheader"><a href="#lecture-17" aria-label="Lecture 17">17</a></th>
+  <td class="lecture-date" role="cell"><time datetime="2024-10-24">Oct 24</time><span class="lecture-day">Thu</span></td>
+  <td class="lecture-topic" role="cell"><a class="lecture-title" href="lecture_notes/10-24-2024.pdf" title="Notes (PDF)">More on vector bundles &amp; line bundles</a></td>
+  <td class="lecture-references" role="cell"><ul class="reading-list">
+<li class="lecture-reading">[<a href="references.html#CH">CH</a>, <a class="reading-location" href="https://www.math.nagoya-u.ac.jp/~larsh/teaching/S2022_A/schemes.pdf#section.8" title="CH, p. 64" aria-label="CH §8">§8</a>]
+</li>
+<li class="lecture-reading">Equivalent characterizations of invertible modules: [<a href="references.html#STK">STK</a>, Tags <a href="https://stacks.math.columbia.edu/tag/0AFW">0AFW</a> &amp; <a href="https://stacks.math.columbia.edu/tag/0408">0408</a>]
+</li>
+<li class="lecture-reading">Vector bundles &amp; line bundles: [<a href="references.html#GW">GW</a>, <a class="reading-location" href="https://link.springer.com/content/pdf/10.1007/978-3-658-30733-2_8.pdf#page=9" title="GW, p. 180 · Springer" aria-label="GW §7.5">§7.5</a>; <a href="references.html#V">V</a>, <a class="reading-location" href="https://math.stanford.edu/~vakil/216blog/FOAGjul2724public.pdf#page=404" title="V, PDF p. 404" aria-label="V §14.2">§14.2</a>–<a class="reading-location" href="https://math.stanford.edu/~vakil/216blog/FOAGjul2724public.pdf#page=410" title="V, PDF p. 410" aria-label="V 14.3">14.3</a>]
+</li>
+</ul>
+<div class="reading-heading"><em>Extra material for those interested:</em></div>
+<ul class="reading-list">
+<li class="lecture-reading"><a href="https://msp.org/pjm/1966/18-2/pjm-v18-n2-p04-s.pdf" title="Luther Claborn, Every abelian group is a class group">Claborn&#x27;s paper proving that every abelian group is the Picard group of a Dedekind domain</a>
+</li>
+<li class="lecture-reading">Dold and Puppe&#x27;s paper <a href="https://www.sas.rochester.edu/mth/sites/doug-ravenel/otherpapers/dold-puppe2.pdf"><em>Duality, trace, and transfer</em></a> on dualizable objects
+</li>
+</ul></td>
+</tr>
+<tr id="lecture-18" data-lecture role="row">
+  <th class="lecture-number" scope="row" role="rowheader"><a href="#lecture-18" aria-label="Lecture 18">18</a></th>
+  <td class="lecture-date" role="cell"><time datetime="2024-10-29">Oct 29</time><span class="lecture-day">Tue</span></td>
+  <td class="lecture-topic" role="cell"><a class="lecture-title" href="lecture_notes/10-28-2024.pdf" title="Notes (PDF)">Projective space I</a></td>
+  <td class="lecture-references" role="cell"><ul class="reading-list">
+<li class="lecture-reading">[<a href="references.html#CH">CH</a>, <a class="reading-location" href="https://www.math.nagoya-u.ac.jp/~larsh/teaching/S2022_A/schemes.pdf#section.10" title="CH, p. 80" aria-label="CH §10">§10</a>]
+</li>
+<li class="lecture-reading">Zariski descent for quasicoherent sheaves: [<a href="references.html#CH">CH</a>, <a class="reading-location" href="https://www.math.nagoya-u.ac.jp/~larsh/teaching/S2022_A/schemes.pdf#equation.8.13" title="CH, p. 69" aria-label="CH Theorem 8.13">Theorem 8.13</a>; <a href="references.html#Elm">Elm</a>, <a class="reading-location" href="https://eldenelmanto.com/wp-content/uploads/2020/11/232-9.pdf#subsubsection.9.0.1" title="Elmanto, Theorem 9.0.1" aria-label="Elm Theorem 9.0.1">Theorem 9.0.1</a>]
+</li>
+</ul>
+<div class="reading-heading"><em>Extra material for those interested:</em></div>
+<ul class="reading-list">
+<li class="lecture-reading">Faithfully flat descent for quasicoherent sheaves: [<a href="references.html#STK">STK</a>, Tag <a href="https://stacks.math.columbia.edu/tag/023R">023R</a>]
+</li>
+</ul></td>
+</tr>
+<tr id="lecture-19" data-lecture role="row">
+  <th class="lecture-number" scope="row" role="rowheader"><a href="#lecture-19" aria-label="Lecture 19">19</a></th>
+  <td class="lecture-date" role="cell"><time datetime="2024-10-31">Oct 31</time><span class="lecture-day">Thu</span></td>
+  <td class="lecture-topic" role="cell"><a class="lecture-title" href="lecture_notes/final_paper_topic_presentation.pdf" title="Slides (PDF)">A survey on potential term paper topics</a></td>
+  <td class="lecture-references" role="cell"></td>
+</tr>
+<tr id="lecture-20" data-lecture role="row">
+  <th class="lecture-number" scope="row" role="rowheader"><a href="#lecture-20" aria-label="Lecture 20">20</a></th>
+  <td class="lecture-date" role="cell"><time datetime="2024-11-05">Nov 5</time><span class="lecture-day">Tue</span></td>
+  <td class="lecture-topic" role="cell"><a class="lecture-title" href="lecture_notes/11-05-2024.pdf" title="Notes (PDF)">Projective space II</a></td>
+  <td class="lecture-references" role="cell"><ul class="reading-list">
+<li class="lecture-reading">[<a href="references.html#CH">CH</a>, <a class="reading-location" href="https://www.math.nagoya-u.ac.jp/~larsh/teaching/S2022_A/schemes.pdf#section.10" title="CH, p. 80" aria-label="CH §10">§10</a>]
+</li>
+<li class="lecture-reading">Representability of Grassmannians: [<a href="references.html#GW">GW</a>, <a class="reading-location" href="https://link.springer.com/content/pdf/10.1007/978-3-658-30733-2_9.pdf#page=6" title="GW, p. 213 · Springer" aria-label="GW §§8.4">§§8.4</a> &amp; <a class="reading-location" href="https://link.springer.com/content/pdf/10.1007/978-3-658-30733-2_9.pdf#page=9" title="GW, p. 216 · Springer" aria-label="GW 8.5">8.5</a>]
+</li>
+</ul></td>
+</tr>
+<tr id="lecture-21" data-lecture role="row">
+  <th class="lecture-number" scope="row" role="rowheader"><a href="#lecture-21" aria-label="Lecture 21">21</a></th>
+  <td class="lecture-date" role="cell"><time datetime="2024-11-07">Nov 7</time><span class="lecture-day">Thu</span></td>
+  <td class="lecture-topic" role="cell"><a class="lecture-title" href="lecture_notes/11-07-2024.pdf" title="Notes (PDF)">Group schemes and the Proj-construction I</a></td>
+  <td class="lecture-references" role="cell"><ul class="reading-list">
+<li class="lecture-reading">Notes on <a href="handouts/monoids_groups_and_actions.pdf"><em>Monoids, groups, and actions</em></a>
+</li>
+<li class="lecture-reading">Examples of group schemes: [<a href="references.html#STK">STK</a>, Tag <a href="https://stacks.math.columbia.edu/tag/047F">047F</a>]
+</li>
+</ul></td>
+</tr>
+<tr id="lecture-22" data-lecture role="row">
+  <th class="lecture-number" scope="row" role="rowheader"><a href="#lecture-22" aria-label="Lecture 22">22</a></th>
+  <td class="lecture-date" role="cell"><time datetime="2024-11-12">Nov 12</time><span class="lecture-day">Tue</span></td>
+  <td class="lecture-topic" role="cell"><div class="lecture-away">Peter away: video lecture</div><a class="lecture-title" href="lecture_notes/11-12-2024.pdf" title="Notes (PDF)">Group schemes and the Proj-construction II</a><div class="lecture-recording"><a href="https://www.youtube.com/watch?v=OXZb6_KD12s" aria-label="Recording of lecture 22">Recording</a></div></td>
+  <td class="lecture-references" role="cell"><ul class="reading-list">
+<li class="lecture-reading">Graded rings: [<a href="references.html#GW">GW</a>, <a class="reading-location" href="https://link.springer.com/content/pdf/10.1007/978-3-658-30733-2_14.pdf#page=2" title="GW, p. 371 · Springer" aria-label="GW §13.1">§13.1</a>; <a href="references.html#V">V</a>, <a class="reading-location" href="https://math.stanford.edu/~vakil/216blog/FOAGjul2724public.pdf#page=148" title="V, PDF p. 148" aria-label="V beginning of §4.5">beginning of §4.5</a>]
+</li>
+<li class="lecture-reading">Proj of a graded ring: [<a href="references.html#GW">GW</a>, <a class="reading-location" href="https://link.springer.com/content/pdf/10.1007/978-3-658-30733-2_14.pdf#page=4" title="GW, p. 373 · Springer" aria-label="GW §13.2">§13.2</a>; <a href="references.html#STK">STK</a>, Tag <a href="https://stacks.math.columbia.edu/tag/01M3">01M3</a>; <a href="references.html#V">V</a>, <a class="reading-location" href="https://math.stanford.edu/~vakil/216blog/FOAGjul2724public.pdf#page=148" title="V, PDF p. 148" aria-label="V remainder of §4.5">remainder of §4.5</a>] or <a href="https://virtualmath1.stanford.edu/~conrad/216APage/handouts/proj.pdf">Brian Conrad&#x27;s notes</a>
+</li>
+</ul></td>
+</tr>
+<tr id="lecture-23" data-lecture role="row">
+  <th class="lecture-number" scope="row" role="rowheader"><a href="#lecture-23" aria-label="Lecture 23">23</a></th>
+  <td class="lecture-date" role="cell"><time datetime="2024-11-14">Nov 14</time><span class="lecture-day">Thu</span></td>
+  <td class="lecture-topic" role="cell"><a class="lecture-title" href="lecture_notes/11-14-2024.pdf" title="Notes (PDF)">Properties of morphisms of schemes I</a></td>
+  <td class="lecture-references" role="cell"><ul class="reading-list">
+<li class="lecture-reading">[<a href="references.html#GW">GW</a>, <a class="reading-location" href="https://link.springer.com/content/pdf/10.1007/978-3-658-30733-2_5.pdf#page=15" title="GW, p. 109 · Springer" aria-label="GW §§4.9">§§4.9</a>–<a class="reading-location" href="https://link.springer.com/content/pdf/10.1007/978-3-658-30733-2_5.pdf#page=18" title="GW, p. 112 · Springer" aria-label="GW 4.11">4.11</a>; <a href="references.html#V">V</a>, <a class="reading-location" href="https://math.stanford.edu/~vakil/216blog/FOAGjul2724public.pdf#page=229" title="V, PDF p. 229" aria-label="V §§8.1">§§8.1</a> &amp; <a class="reading-location" href="https://math.stanford.edu/~vakil/216blog/FOAGjul2724public.pdf#page=236" title="V, PDF p. 236" aria-label="V 8.3">8.3</a>]
+</li>
+<li class="lecture-reading">(Locally) closed immersions: [<a href="references.html#GW">GW</a>, <a class="reading-location" href="https://link.springer.com/content/pdf/10.1007/978-3-658-30733-2_4.pdf#page=19" title="GW, p. 85 · Springer" aria-label="GW §§3.14">§§3.14</a>–<a class="reading-location" href="https://link.springer.com/content/pdf/10.1007/978-3-658-30733-2_4.pdf#page=21" title="GW, p. 87 · Springer" aria-label="GW 3.16">3.16</a>]
+</li>
+</ul></td>
+</tr>
+<tr id="lecture-24" data-lecture role="row">
+  <th class="lecture-number" scope="row" role="rowheader"><a href="#lecture-24" aria-label="Lecture 24">24</a></th>
+  <td class="lecture-date" role="cell"><time datetime="2024-11-19">Nov 19</time><span class="lecture-day">Tue</span></td>
+  <td class="lecture-topic" role="cell"><a class="lecture-title" href="lecture_notes/11-19-2024.pdf" title="Notes (PDF)">Properties of morphisms of schemes II</a></td>
+  <td class="lecture-references" role="cell"><ul class="reading-list">
+<li class="lecture-reading">Quasiseparatedness via the diagonal &amp; cancellation: [<a href="references.html#V">V</a>, <a class="reading-location" href="https://math.stanford.edu/~vakil/216blog/FOAGjul2724public.pdf#page=312" title="V, PDF p. 312" aria-label="V §11.1">§11.1</a>]
+</li>
+<li class="lecture-reading">Separatedness: [<a href="references.html#GW">GW</a>, <a class="reading-location" href="https://link.springer.com/content/pdf/10.1007/978-3-658-30733-2_10.pdf#page=2" title="GW, p. 231 · Springer" aria-label="GW §§9.1">§§9.1</a>–<a class="reading-location" href="https://link.springer.com/content/pdf/10.1007/978-3-658-30733-2_10.pdf#page=4" title="GW, p. 233 · Springer" aria-label="GW 9.3">9.3</a>; <a href="references.html#V">V</a>, <a class="reading-location" href="https://math.stanford.edu/~vakil/216blog/FOAGjul2724public.pdf#page=314" title="V, PDF p. 314" aria-label="V §11.2">§11.2</a>]
+</li>
+<li class="lecture-reading">Affine communication lemma: [<a href="references.html#V">V</a>, <a class="reading-location" href="https://math.stanford.edu/~vakil/216blog/FOAGjul2724public.pdf#page=161" title="V, PDF p. 161" aria-label="V §5.3">§5.3</a>]
+</li>
+<li class="lecture-reading"><a href="https://kskedlaya.org/math203b-win20/affine-communication.pdf">Kiran Kedlaya&#x27;s handout on the affine communication lemma</a>
+<ul>
+<li class="lecture-reading">This handout explains a number of ways the affine communication lemma can be used</li>
+</ul>
+</li>
+<li class="lecture-reading">Morphisms (locally) of finite type: [<a href="references.html#GW">GW</a>, <a class="reading-location" href="https://link.springer.com/content/pdf/10.1007/978-3-658-30733-2_11.pdf#page=3" title="GW, p. 246 · Springer" aria-label="GW §10.2">§10.2</a>; <a href="references.html#STK">STK</a>, Tag <a href="https://stacks.math.columbia.edu/tag/01T0">01T0</a>]
+</li>
+<li class="lecture-reading">Morphisms (locally) of finite presentation: [<a href="references.html#GW">GW</a>, <a class="reading-location" href="https://link.springer.com/content/pdf/10.1007/978-3-658-30733-2_11.pdf#page=12" title="GW, p. 255 · Springer" aria-label="GW §10.9">§10.9</a>; <a href="references.html#STK">STK</a>, Tag <a href="https://stacks.math.columbia.edu/tag/01TO">01TO</a>]
+</li>
+<li class="lecture-reading">Integral &amp; finite morphisms: [<a href="references.html#GW">GW</a>, <a class="reading-location" href="https://link.springer.com/content/pdf/10.1007/978-3-658-30733-2_13.pdf#page=5" title="GW, p. 328 · Springer" aria-label="GW §12.3">§12.3</a>; <a href="references.html#V">V</a>, <a class="reading-location" href="https://math.stanford.edu/~vakil/216blog/FOAGjul2724public.pdf#page=238" title="V, PDF p. 238" aria-label="V §8.3.5">§8.3.5</a>]
+</li>
+<li class="lecture-reading">A single place for most finiteness conditions for morphisms: [<a href="references.html#V">V</a>, <a class="reading-location" href="https://math.stanford.edu/~vakil/216blog/FOAGjul2724public.pdf#page=236" title="V, PDF p. 236" aria-label="V §8.3">§8.3</a>]
+</li>
+<li class="lecture-reading">Permanence for properties of morphisms of schemes: [<a href="references.html#GW">GW</a>, <a class="reading-location" href="https://link.springer.com/content/pdf/bbm:978-3-658-30733-2/1#page=36" title="GW, p. 582" aria-label="GW Appendix C">Appendix C</a>]
+</li>
+<li class="lecture-reading">Relations between properties of morphisms of schemes: [<a href="references.html#GW">GW</a>, <a class="reading-location" href="https://link.springer.com/content/pdf/bbm:978-3-658-30733-2/1#page=39" title="GW, p. 585" aria-label="GW Appendix D">Appendix D</a>]
+</li>
+</ul></td>
+</tr>
+<tr id="lecture-25" data-lecture role="row">
+  <th class="lecture-number" scope="row" role="rowheader"><a href="#lecture-25" aria-label="Lecture 25">25</a></th>
+  <td class="lecture-date" role="cell"><time datetime="2024-11-21">Nov 21</time><span class="lecture-day">Thu</span></td>
+  <td class="lecture-topic" role="cell"><a class="lecture-title" href="lecture_notes/11-21-2024.pdf" title="Notes (PDF)">Properness I</a></td>
+  <td class="lecture-references" role="cell"><div class="reading-heading"><em>Important reading:</em></div>
+<ul class="reading-list">
+<li class="lecture-reading">[<a href="references.html#CH">CH</a>, <a class="reading-location" href="https://www.math.nagoya-u.ac.jp/~larsh/teaching/S2022_A/schemes.pdf#section.12" title="CH, p. 96" aria-label="CH §12">§12</a>]
+</li>
+<li class="lecture-reading">The basic definition of properness: [<a href="references.html#GW">GW</a>, <a class="reading-location" href="https://link.springer.com/content/pdf/10.1007/978-3-658-30733-2_13.pdf#page=25" title="GW, p. 348 · Springer" aria-label="GW §12.13">§12.13</a>; <a href="references.html#V">V</a>, <a class="reading-location" href="https://math.stanford.edu/~vakil/216blog/FOAGjul2724public.pdf#page=324" title="V, PDF p. 324" aria-label="V §11.4">§11.4</a>]
+</li>
+<li class="lecture-reading">Characterizations of universally closed maps in topology: [<a href="references.html#STK">STK</a>, Tag <a href="https://stacks.math.columbia.edu/tag/005M">005M</a>]
+</li>
+<li class="lecture-reading">Background on valuation rings: [<a href="references.html#STK">STK</a>, Tag <a href="https://stacks.math.columbia.edu/tag/00I8">00I8</a>]
+</li>
+<li class="lecture-reading">Universally closed ⇒ quasicompact: [<a href="https://mathoverflow.net/questions/23337/">MO:23337</a>]
+</li>
+<li class="lecture-reading">Valuative criteria:
+<ul>
+<li class="lecture-reading">[<a href="references.html#GW">GW</a>, <a class="reading-location" href="https://link.springer.com/content/pdf/10.1007/978-3-658-30733-2_16.pdf#page=3" title="GW, p. 493 · Springer" aria-label="GW §§15.2">§§15.2</a>–<a class="reading-location" href="https://link.springer.com/content/pdf/10.1007/978-3-658-30733-2_16.pdf#page=4" title="GW, p. 494 · Springer" aria-label="GW 15.3">15.3</a>; <a href="references.html#V">V</a>, <a class="reading-location" href="https://math.stanford.edu/~vakil/216blog/FOAGjul2724public.pdf#page=389" title="V, PDF p. 389" aria-label="V §13.7">§13.7</a>]</li>
+<li class="lecture-reading"><a href="https://virtualmath1.stanford.edu/~conrad/216APage/handouts/valcrit.pdf">Brian Conrad&#x27;s notes on valuative criteria</a> (these are really nice!)</li>
+</ul>
+</li>
+</ul>
+<div class="reading-heading"><em>Less important reading that may be useful:</em></div>
+<ul class="reading-list">
+<li class="lecture-reading">Characterization of compactness and Hausdorffness via ultrafilters: <a href="https://akruckman.faculty.wesleyan.edu/files/2019/07/ultrafilters.pdf">Alex Kruckman&#x27;s notes on ultrafilters</a> or [<a href="references.html#B">B:GTop<sub>I</sub></a>, <a class="reading-location" href="https://link.springer.com/content/pdf/10.1007/978-3-642-61701-0_3.pdf#page=41" title="B, p. 57 · Springer" aria-label="B:GTopI Chapter I, §6">Chapter I, §6</a>–<a class="reading-location" href="https://link.springer.com/content/pdf/10.1007/978-3-642-61701-0_3.pdf#page=52" title="B, p. 68 · Springer" aria-label="B:GTopI 7">7</a>]
+<ul>
+<li class="lecture-reading"><em>Note:</em> In Bourbaki, &quot;compact&quot; includes &quot;Hausdorffness&quot;</li>
+<li class="lecture-reading">Generalization to proper maps: [<a href="references.html#B">B:GTop<sub>I</sub></a>, <a class="reading-location" href="https://link.springer.com/content/pdf/10.1007/978-3-642-61701-0_3.pdf#page=85" title="B, p. 101 · Springer" aria-label="B:GTopI Chapter I, §10.2, Theorem 1">Chapter I, §10.2, Theorem 1</a>]</li>
+</ul>
+</li>
+<li class="lecture-reading">Some relationships between valuation rings and ultrafilters: [<a href="https://mathoverflow.net/questions/321848/">MO:321848</a>]
+</li>
+<li class="lecture-reading">Examples of rings with linearly ordered spectra that aren&#x27;t valuation rings: [<a href="https://math.stackexchange.com/questions/2813649/">MO:2813649</a>]
+</li>
+<li class="lecture-reading">A non-noetherian valuation ring of Krull dimension 1: [<a href="https://math.stackexchange.com/questions/363166">MO:363166</a>]
+</li>
+</ul></td>
+</tr>
+<tr id="lecture-26" data-lecture role="row">
+  <th class="lecture-number" scope="row" role="rowheader"><a href="#lecture-26" aria-label="Lecture 26">26</a></th>
+  <td class="lecture-date" role="cell"><time datetime="2024-11-26">Nov 26</time><span class="lecture-day">Tue</span></td>
+  <td class="lecture-topic" role="cell"><a class="lecture-title" href="lecture_notes/11-26-2024.pdf" title="Notes (PDF)">Properness II</a></td>
+  <td class="lecture-references" role="cell"><ul class="reading-list">
+<li class="lecture-reading"><a href="#lecture-25">Anything from last time that you need brushing up on</a>
+</li>
+<li class="lecture-reading">[<a href="references.html#CH">CH</a>, <a class="reading-location" href="https://www.math.nagoya-u.ac.jp/~larsh/teaching/S2022_A/schemes.pdf#section.12" title="CH, p. 96" aria-label="CH §12">§12</a>]
+</li>
+<li class="lecture-reading">The Plücker embedding: [<a href="references.html#GW">GW</a>, <a class="reading-location" href="https://link.springer.com/content/pdf/10.1007/978-3-658-30733-2_9.pdf#page=13" title="GW, p. 220 · Springer" aria-label="GW §8.10">§8.10</a>]
+</li>
+</ul></td>
+</tr>
+<tr data-break class="lecture-break"><td></td><td class="lecture-date"><time datetime="2024-11-28">Nov 28</time></td><td colspan="2">Holiday: no lecture</td></tr>
+<tr id="lecture-27" data-lecture role="row">
+  <th class="lecture-number" scope="row" role="rowheader"><a href="#lecture-27" aria-label="Lecture 27">27</a></th>
+  <td class="lecture-date" role="cell"><time datetime="2024-12-03">Dec 3</time><span class="lecture-day">Tue</span></td>
+  <td class="lecture-topic" role="cell"><a class="lecture-title" href="lecture_notes/12-03-2024.pdf" title="Notes (PDF)">Divisors I</a></td>
+  <td class="lecture-references" role="cell"><ul class="reading-list">
+<li class="lecture-reading">Divisors: [<a href="references.html#CH">CH</a>, <a class="reading-location" href="https://www.math.nagoya-u.ac.jp/~larsh/teaching/S2022_A/schemes.pdf#section.9" title="CH, p. 72" aria-label="CH §9">§9</a>; <a href="references.html#STK">STK</a>, Tags <a href="https://stacks.math.columbia.edu/tag/01WQ">01WQ</a> &amp; <a href="https://stacks.math.columbia.edu/tag/0C4S">0C4S</a>]
+</li>
+<li class="lecture-reading">Nagata compactifications (for those interested): <a href="https://math.stanford.edu/~conrad/papers/nagatafinal.pdf">Brian Conrad&#x27;s notes</a> and [<a href="references.html#STK">STK</a>, Tags <a href="https://stacks.math.columbia.edu/tag/0ATT">0ATT</a> &amp; <a href="https://stacks.math.columbia.edu/tag/0F3T">0F3T</a>]
+</li>
+</ul></td>
+</tr>
+<tr id="lecture-28" data-lecture role="row">
+  <th class="lecture-number" scope="row" role="rowheader"><a href="#lecture-28" aria-label="Lecture 28">28</a></th>
+  <td class="lecture-date" role="cell"><time datetime="2024-12-05">Dec 5</time><span class="lecture-day">Thu</span></td>
+  <td class="lecture-topic" role="cell"><a class="lecture-title" href="lecture_notes/12-05-2024.pdf" title="Notes (PDF)">Divisors II/Curves</a></td>
+  <td class="lecture-references" role="cell"><ul class="reading-list">
+<li class="lecture-reading">[<a href="references.html#V">V</a>, <a class="reading-location" href="https://math.stanford.edu/~vakil/216blog/FOAGjul2724public.pdf#page=465" title="V, PDF p. 465" aria-label="V §16.3">§16.3</a>]
+</li>
+</ul></td>
+</tr>
+<tr data-break class="bonus"><th colspan="4" scope="rowgroup">End of official instruction/start of RRR week</th></tr>
+<tr id="lecture-29" data-lecture role="row">
+  <th class="lecture-number" scope="row" role="rowheader"><a href="#lecture-29" aria-label="Lecture 29">29</a></th>
+  <td class="lecture-date" role="cell"><time datetime="2024-12-10">Dec 10</time><span class="lecture-day">Tue</span></td>
+  <td class="lecture-topic" role="cell"><a class="lecture-title" href="lecture_notes/12-10-2024.pdf" title="Notes (PDF)">Cohomology of curves I</a></td>
+  <td class="lecture-references" role="cell"><ul class="reading-list">
+<li class="lecture-reading">[<a href="references.html#CH">CH</a>, <a class="reading-location" href="https://www.math.nagoya-u.ac.jp/~larsh/teaching/S2022_A/schemes.pdf#section.12" title="CH, p. 96" aria-label="CH §§12">§§12</a>–<a class="reading-location" href="https://www.math.nagoya-u.ac.jp/~larsh/teaching/S2022_A/schemes.pdf#section.15" title="CH, p. 127" aria-label="CH 15">15</a>]
+</li>
+<li class="lecture-reading">[<a href="references.html#V">V</a>, <a class="reading-location" href="https://math.stanford.edu/~vakil/216blog/FOAGjul2724public.pdf#page=465" title="V, PDF p. 465" aria-label="V §16.3">§16.3</a> &amp; <a class="reading-location" href="https://math.stanford.edu/~vakil/216blog/FOAGjul2724public.pdf#page=535" title="V, PDF p. 535" aria-label="V Chapter 19">Chapter 19</a>]
+</li>
+<li class="lecture-reading">Grothendieck vanishing for (non-noetherian) spectral spaces: [<a href="references.html#STK">STK</a>, Tag <a href="https://stacks.math.columbia.edu/tag/0A3G">0A3G</a>]
+</li>
+<li class="lecture-reading">&quot;Axiomatic&quot; approach to the cohomology of curves: Chapter 3 of Martin Olsson&#x27;s <a href="references.html#Olsson"><em>First-year algebraic geometry supplement</em></a>
+</li>
+</ul></td>
+</tr>
+<tr id="lecture-30" data-lecture role="row">
+  <th class="lecture-number" scope="row" role="rowheader"><a href="#lecture-30" aria-label="Lecture 30">30</a></th>
+  <td class="lecture-date" role="cell"><time datetime="2024-12-12">Dec 12</time><span class="lecture-day">Thu</span></td>
+  <td class="lecture-topic" role="cell"><a class="lecture-title" href="lecture_notes/12-12-2024.pdf" title="Notes (PDF)">Cohomology of curves II</a></td>
+  <td class="lecture-references" role="cell"><ul class="reading-list">
+<li class="lecture-reading">Cohomology of curves and Riemann–Roch: [<a href="references.html#CH">CH</a>, <a class="reading-location" href="https://www.math.nagoya-u.ac.jp/~larsh/teaching/S2022_A/schemes.pdf#section.12" title="CH, p. 96" aria-label="CH §§12">§§12</a>–<a class="reading-location" href="https://www.math.nagoya-u.ac.jp/~larsh/teaching/S2022_A/schemes.pdf#section.15" title="CH, p. 127" aria-label="CH 15">15</a>; <a href="references.html#V">V</a>, <a class="reading-location" href="https://math.stanford.edu/~vakil/216blog/FOAGjul2724public.pdf#page=535" title="V, PDF p. 535" aria-label="V Chapter 19">Chapter 19</a>]
+</li>
+<li class="lecture-reading">Sheaf theory perspective on Poincaré duality in topology: [<a href="references.html#KS">KS</a>, <a class="reading-location" href="https://link.springer.com/content/pdf/10.1007/978-3-662-02661-8_5.pdf#page=20" title="KS, p. 158 · Springer" aria-label="KS §3.4">§3.4</a>]
+</li>
+</ul></td>
+</tr>
+      </tbody>
+    </table>
+    <p id="empty-search" class="empty-search" hidden>No lectures match this search. Try a different topic or date.</p>
+  </div>
+</section>
+<section class="course-section" id="supplements">
+  <h2>Supplemental notes</h2>
+  <div class="course-description">
+    <ul>
+      <li><a href="handouts/representable_monomorphisms.pdf"><em>Representable monomorphisms</em></a> · <a href="#lecture-13">Lecture 13</a></li>
+      <li><a href="handouts/monoids_groups_and_actions.pdf"><em>Monoids, groups, and actions</em></a> · <a href="#lecture-21">Lecture 21</a></li>
+    </ul>
+  </div>
+</section>
+
+    </div>
+    <footer class="site-footer"><span>© Peter J. Haine</span><a href="https://lor.instructure.com/resources/2d842f79a96f40d890a5c675e39a64c7?shared">Canvas archive</a><a href="#top">Back to top</a></footer>
+  </main>
+</body>
+</html>
